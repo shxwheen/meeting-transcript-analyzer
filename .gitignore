@@ -1,0 +1,19 @@
+# Sensitive configuration files
+.kiro/settings/mcp.json
+
+# Private meeting data
+transcripts/
+meeting-notes/
+
+# IDE settings (optional - uncomment if you want to exclude)
+# .vscode/
+
+# Node modules (if any)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "notion": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@n24q02m/better-notion-mcp"
+      ],
+      "env": {
+        "NOTION_TOKEN": "your_notion_integration_token_here"
+      },
+      "disabled": false,
+      "autoApprove": []
+    },
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "your_github_personal_access_token_here"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
